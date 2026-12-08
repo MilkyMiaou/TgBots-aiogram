@@ -1,0 +1,24 @@
+.
+├── README.md
+├── alembic
+│   └── <файлы с миграциями>
+├── alembic.ini
+├── bot
+│   ├── __init__.py
+│   ├── __main__.py
+│   ├── config.py
+│   ├── db
+│   │   └── <разные файлы>
+│   ├── handlers
+│   │   ├── __init__.py
+│   │   └── <разные файлы>
+│   ├── i18n
+│   │   └── <разные файлы>
+│   ├── logging_config.py
+│   └── middlewares
+│       ├── __init__.py
+│       └── <разные файлы>
+├── settings.example.toml
+├── settings.toml
+├── pyproject.toml
+└── uv.lock
